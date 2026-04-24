@@ -1,0 +1,16 @@
+# MLAI — Configuracion fail2ban basica
+# Se monta como /etc/fail2ban/jail.d/mlai.local
+
+[sshd]
+enabled = true
+port = ssh
+filter = sshd
+logpath = /var/log/auth.log
+maxretry = 3
+bantime = 3600
+findtime = 600
+
+[DEFAULT]
+bantime = 3600
+findtime = 600
+maxretry = 3
